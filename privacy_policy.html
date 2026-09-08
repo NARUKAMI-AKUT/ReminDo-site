@@ -63,7 +63,7 @@
   <header>
     <div class="app-name">ReminDo</div>
     <h1>プライバシーポリシー</h1>
-    <p class="updated">最終更新: 2026年6月30日</p>
+    <p class="updated">最終更新: 2026年9月8日</p>
   </header>
 
   <section>
@@ -90,7 +90,7 @@
         </tr>
         <tr>
           <td>タスク・プロファイルデータ</td>
-          <td>アプリ機能・デバイス間同期</td>
+          <td>アプリ機能・デバイス間同期・家族間の共有（下記4章参照）</td>
           <td>あり（Google / Firebase）</td>
         </tr>
         <tr>
@@ -113,6 +113,16 @@
           <td>Google カレンダーとのタスク同期（連携オン時のみ）</td>
           <td>あり（Google）</td>
         </tr>
+        <tr>
+          <td>購入情報（サブスクリプション状態）</td>
+          <td>有料プラン加入状況の確認</td>
+          <td>あり（Google Play）</td>
+        </tr>
+        <tr>
+          <td>Amazon アカウント連携情報・音声アシスタント利用者 ID</td>
+          <td>Amazon Alexa 連携によるタスクの音声読み上げ・お知らせ通知（連携オン時のみ）</td>
+          <td>あり（Amazon）</td>
+        </tr>
       </tbody>
     </table>
     <p style="color: var(--muted); font-size: 0.9rem;">ゲスト（匿名）としてご利用の場合、メールアドレスは収集しません。ただしデバイス間同期のため匿名のユーザー ID が発行され、タスク等のデータは上記と同様に Firebase に送信されます。</p>
@@ -120,7 +130,7 @@
 
   <section>
     <h2>3. 第三者サービス</h2>
-    <p>本アプリは以下の Google サービスを利用しています。各サービスの個人情報取り扱いについては、Google のプライバシーポリシーをご確認ください。</p>
+    <p>本アプリは以下のサービスを利用しています。各サービスの個人情報取り扱いについては、それぞれのプライバシーポリシーをご確認ください。</p>
     <ul>
       <li><strong>Firebase Authentication</strong> — アカウント管理・認証</li>
       <li><strong>Cloud Firestore</strong> — デバイス間データ同期</li>
@@ -128,12 +138,25 @@
       <li><strong>Firebase Crashlytics</strong> — クラッシュレポート収集</li>
       <li><strong>Google AdMob</strong> — 広告配信（無料プランのみ）</li>
       <li><strong>Google Calendar API</strong> — カレンダー同期（ユーザーが連携をオンにした場合のみ）</li>
+      <li><strong>Google Play 課金（Billing）</strong> — サブスクリプションの購入・状態確認</li>
+      <li><strong>Amazon Alexa（Alexa Skills Kit）</strong> — 音声アシスタントとの連携機能。連携をオンにした場合、アカウントリンクにより本アプリのユーザー ID と Amazon の音声アシスタント利用者 ID が紐づけられ、リマインド時刻にタスクの件数をお知らせするほか、話しかけに応じて未完了タスクの内容（タイトル・担当する家族の名前）を読み上げます。連携をオンにしない限り、Amazon への情報送信は発生しません。</li>
     </ul>
-    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー →</a></p>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー →</a> ／ <a href="https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=468496" target="_blank" rel="noopener">Amazon プライバシー規約 →</a></p>
   </section>
 
   <section>
-    <h2>4. アカウントとデータの削除</h2>
+    <h2>4. 家族共有機能について</h2>
+    <p>本アプリは、家族のメンバーを招待コードで結びつけ、タスクを共有できる機能を備えています。家族グループに参加すると、以下の情報が家族メンバー間で共有されます。</p>
+    <ul>
+      <li>「家族に公開」を選択したタスクのタイトル・期限・完了状況</li>
+      <li>子どもプロフィール（保護者が作成する、ログイン不要の管理対象プロフィール）に登録されたタスク情報</li>
+      <li>家族メンバーの表示名</li>
+    </ul>
+    <p>「非公開」に設定したタスクは、本人以外の家族メンバーには表示されません。家族グループからの脱退・除名・解散を行うと、共有されていた相手のデータは端末・アカウントの双方から削除されます。</p>
+  </section>
+
+  <section>
+    <h2>5. アカウントとデータの削除</h2>
     <p>本アプリ内からアカウントとすべてのデータを削除できます。</p>
     <div class="delete-box">
       <strong>削除手順：</strong><br>
@@ -144,13 +167,15 @@
     <ul>
       <li>Firebase Authentication アカウント（メールアドレス・ユーザー ID）</li>
       <li>Cloud Firestore に保存されたタスク・プロファイル・カテゴリ・リマインダーデータ</li>
+      <li>Amazon Alexa 連携情報（連携済みの場合。連携先の Amazon 音声アシスタント利用者 ID との紐づけを解除します）</li>
       <li>端末内のローカルデータ</li>
     </ul>
-    <p><strong>保持されるデータ（削除後も Google が管理）：</strong></p>
+    <p><strong>保持されるデータ（削除後もそれぞれのサービス提供者が管理）：</strong></p>
     <ul>
       <li>Firebase Analytics の匿名集計データ — Google のデータ保持ポリシーに準拠（最大 14 か月）</li>
       <li>Firebase Crashlytics のクラッシュログ — Google のデータ保持ポリシーに準拠（90 日間）</li>
       <li>Google AdMob の広告配信データ — Google のプライバシーポリシーに準拠</li>
+      <li>Google Play の購入履歴 — Google のデータ保持ポリシーに準拠</li>
     </ul>
     <p><strong>ゲスト（未登録）データの自動削除：</strong></p>
     <p>アカウント未登録（ゲスト）のままご利用がない状態が一定期間（最終利用から約30日）続いた場合、当該の匿名アカウントおよび関連データ（Firebase Authentication・Cloud Firestore）は削除されることがあります。データを継続して保持するには、アプリ内でアカウント登録（メールアドレスの登録）を行ってください。</p>
@@ -158,17 +183,17 @@
   </section>
 
   <section>
-    <h2>5. 子どものプライバシー</h2>
-    <p>本アプリは家族向けに設計されており、13歳未満のお子様から意図的に個人情報を収集することはありません。保護者の管理のもとでご利用ください。</p>
+    <h2>6. 子どものプライバシー</h2>
+    <p>本アプリは家族向けに設計されており、13歳未満のお子様から意図的に個人情報を収集することはありません。子どもプロフィールは保護者が作成・管理するものであり、子ども本人がアカウントを作成したりログインしたりすることはありません。保護者の管理のもとでご利用ください。</p>
   </section>
 
   <section>
-    <h2>6. ポリシーの変更</h2>
+    <h2>7. ポリシーの変更</h2>
     <p>本ポリシーは予告なく変更される場合があります。変更後のポリシーはこのページに掲載し、最終更新日を更新します。</p>
   </section>
 
   <section>
-    <h2>7. お問い合わせ</h2>
+    <h2>8. お問い合わせ</h2>
     <p>プライバシーに関するご質問は下記までご連絡ください。</p>
     <p><a href="mailto:narukami.dev@gmail.com">narukami.dev@gmail.com</a></p>
   </section>
@@ -180,7 +205,7 @@
   <header>
     <div class="app-name">ReminDo</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: June 30, 2026</p>
+    <p class="updated">Last updated: September 8, 2026</p>
   </header>
 
   <section>
@@ -207,7 +232,7 @@
         </tr>
         <tr>
           <td>Tasks and profile data</td>
-          <td>App functionality and cross-device sync</td>
+          <td>App functionality, cross-device sync, and family sharing (see Section 4 below)</td>
           <td>Yes (Google / Firebase)</td>
         </tr>
         <tr>
@@ -230,6 +255,16 @@
           <td>Task sync with Google Calendar (only when integration is enabled)</td>
           <td>Yes (Google)</td>
         </tr>
+        <tr>
+          <td>Purchase information (subscription status)</td>
+          <td>Verifying premium plan status</td>
+          <td>Yes (Google Play)</td>
+        </tr>
+        <tr>
+          <td>Amazon account link data / voice assistant user ID</td>
+          <td>Task reminders and read-aloud via Amazon Alexa integration (only when enabled)</td>
+          <td>Yes (Amazon)</td>
+        </tr>
       </tbody>
     </table>
     <p style="color: var(--muted); font-size: 0.9rem;">When using the app as a guest (anonymous), we do not collect your email address. However, an anonymous User ID is issued for cross-device sync, and your data (such as tasks) is sent to Firebase as described above.</p>
@@ -237,7 +272,7 @@
 
   <section>
     <h2>3. Third-Party Services</h2>
-    <p>The app uses the following Google services. Please refer to Google's Privacy Policy for details on how they handle data.</p>
+    <p>The app uses the following services. Please refer to each provider's privacy policy for details on how they handle data.</p>
     <ul>
       <li><strong>Firebase Authentication</strong> — account management and authentication</li>
       <li><strong>Cloud Firestore</strong> — cross-device data sync</li>
@@ -245,12 +280,25 @@
       <li><strong>Firebase Crashlytics</strong> — crash report collection</li>
       <li><strong>Google AdMob</strong> — ad delivery (free plan only)</li>
       <li><strong>Google Calendar API</strong> — calendar sync (only when the user enables the integration)</li>
+      <li><strong>Google Play Billing</strong> — subscription purchase and status verification</li>
+      <li><strong>Amazon Alexa (Alexa Skills Kit)</strong> — voice assistant integration. When enabled, account linking associates your app user ID with your Amazon voice assistant user ID. This allows the app to notify you of pending task counts at reminder times and to read out the details of your pending tasks (title and the family member responsible) when you ask. No information is sent to Amazon unless you enable this integration.</li>
     </ul>
-    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy →</a></p>
+    <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy →</a> / <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=468496" target="_blank" rel="noopener">Amazon Privacy Notice →</a></p>
   </section>
 
   <section>
-    <h2>4. Account and Data Deletion</h2>
+    <h2>4. Family Sharing</h2>
+    <p>The app lets family members link their accounts using an invite code to share tasks. Once joined, the following information is shared among family members:</p>
+    <ul>
+      <li>The title, due date, and completion status of tasks marked "Shared with family"</li>
+      <li>Task information registered under child profiles (login-free profiles created and managed by a parent)</li>
+      <li>Family members' display names</li>
+    </ul>
+    <p>Tasks marked "Private" are not visible to other family members. Leaving, removing a member from, or disbanding a family group deletes the other members' shared data from both the device and the account.</p>
+  </section>
+
+  <section>
+    <h2>5. Account and Data Deletion</h2>
     <p>You can delete your account and all associated data from within the app.</p>
     <div class="delete-box">
       <strong>How to delete your account:</strong><br>
@@ -261,13 +309,15 @@
     <ul>
       <li>Firebase Authentication account (email address and user ID)</li>
       <li>All tasks, profiles, categories, and reminder data stored in Cloud Firestore</li>
+      <li>Amazon Alexa integration data (if linked; this unlinks your app account from your Amazon voice assistant user ID)</li>
       <li>Local data stored on your device</li>
     </ul>
-    <p><strong>Data retained after deletion (managed by Google):</strong></p>
+    <p><strong>Data retained after deletion (managed by the respective service provider):</strong></p>
     <ul>
       <li>Firebase Analytics anonymous aggregated data — retained per Google's data retention policy (up to 14 months)</li>
       <li>Firebase Crashlytics crash logs — retained per Google's data retention policy (90 days)</li>
       <li>Google AdMob ad delivery data — retained per Google's Privacy Policy</li>
+      <li>Google Play purchase history — retained per Google's data retention policy</li>
     </ul>
     <p><strong>Automatic deletion of guest (unregistered) data:</strong></p>
     <p>If you use the app as a guest (without registering an account) and remain inactive for a certain period (about 30 days since last use), the anonymous account and its associated data (Firebase Authentication and Cloud Firestore) may be deleted. To keep your data, please register an account (with an email address) within the app.</p>
@@ -275,17 +325,17 @@
   </section>
 
   <section>
-    <h2>5. Children's Privacy</h2>
-    <p>This app is designed for families and does not intentionally collect personal information from children under 13. Please use the app under parental supervision.</p>
+    <h2>6. Children's Privacy</h2>
+    <p>This app is designed for families and does not intentionally collect personal information from children under 13. Child profiles are created and managed by a parent; children do not create accounts or log in themselves. Please use the app under parental supervision.</p>
   </section>
 
   <section>
-    <h2>6. Changes to This Policy</h2>
+    <h2>7. Changes to This Policy</h2>
     <p>We may update this policy at any time. Changes will be posted on this page with an updated date.</p>
   </section>
 
   <section>
-    <h2>7. Contact</h2>
+    <h2>8. Contact</h2>
     <p><a href="mailto:narukami.dev@gmail.com">narukami.dev@gmail.com</a></p>
   </section>
 
