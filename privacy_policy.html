@@ -63,7 +63,7 @@
   <header>
     <div class="app-name">ReminDo</div>
     <h1>プライバシーポリシー</h1>
-    <p class="updated">最終更新: 2026年9月8日</p>
+    <p class="updated">最終更新: 2026年12月3日</p>
   </header>
 
   <section>
@@ -136,7 +136,7 @@
       <li><strong>Cloud Firestore</strong> — デバイス間データ同期</li>
       <li><strong>Firebase Analytics</strong> — 匿名の利用統計</li>
       <li><strong>Firebase Crashlytics</strong> — クラッシュレポート収集</li>
-      <li><strong>Google AdMob</strong> — 広告配信（無料プランのみ）</li>
+      <li><strong>Google AdMob</strong> — 広告配信</li>
       <li><strong>Google Calendar API</strong> — カレンダー同期（ユーザーが連携をオンにした場合のみ）</li>
       <li><strong>Google Play 課金（Billing）</strong> — サブスクリプションの購入・状態確認</li>
       <li><strong>Amazon Alexa（Alexa Skills Kit）</strong> — 音声アシスタントとの連携機能。連携をオンにした場合、アカウントリンクにより本アプリのユーザー ID と Amazon の音声アシスタント利用者 ID が紐づけられ、リマインド時刻にタスクの件数をお知らせするほか、話しかけに応じて未完了タスクの内容（タイトル・担当する家族の名前）を読み上げます。連携をオンにしない限り、Amazon への情報送信は発生しません。</li>
@@ -156,7 +156,34 @@
   </section>
 
   <section>
-    <h2>5. アカウントとデータの削除</h2>
+    <h2>5. 欧州経済領域（EEA）・英国・スイスにお住まいの方へ</h2>
+    <p>これらの地域のお客様には、初回起動時に Google の同意管理（User Messaging Platform）による同意の画面を表示します。次の処理は、お客様の同意に基づいて行います（GDPR 第6条第1項(a)）。</p>
+    <ul>
+      <li>端末への情報の保存と読み取り（広告識別子・アナリティクスのアプリインスタンス ID）</li>
+      <li>パーソナライズ広告の配信と、広告の効果測定（Google AdMob）</li>
+      <li>利用統計の収集（Firebase Analytics）</li>
+    </ul>
+    <p>本アプリの Firebase Analytics は、Google 広告にリンクしていません。同意いただけない場合も本アプリはご利用いただけます。その場合、パーソナライズされない広告か制限付きの広告を表示し（広告が表示されないこともあります）、アナリティクスは Cookie や識別子を使わない形でのみ動作します。</p>
+    <p>アカウント・タスク等のデータ（Firebase Authentication・Cloud Firestore）は、お客様にサービスを提供するために処理します（GDPR 第6条第1項(b)）。クラッシュ情報（Firebase Crashlytics）は、不具合を直してアプリを安全に動かすための正当な利益に基づいて収集します（GDPR 第6条第1項(f)）。</p>
+    <p><strong>同意の変更・撤回:</strong> アプリの「設定」→「アプリ情報」→「プライバシーの設定」から、いつでも変更・撤回できます。</p>
+    <p><strong>お客様の権利:</strong> ご自身のデータへのアクセス、訂正、消去、処理の制限、異議申し立て、データポータビリティ、同意の撤回、お住まいの国の監督機関への苦情申し立ての権利があります。アカウントとデータの消去はアプリ内からできます（7章）。その他のご依頼は下記の連絡先へどうぞ。Google が処理するデータについては、Google のプライバシーポリシーに記載の方法でもご依頼いただけます。</p>
+    <p>データは Google のサーバー（欧州経済領域の外を含む）で処理されることがあります。</p>
+  </section>
+
+  <section>
+    <h2>6. 米国の州（カリフォルニア州など）にお住まいの方へ</h2>
+    <p>本アプリは、個人情報を金銭と引き換えに販売していません。ただし、広告の配信と効果測定のために、次の情報を Google と共有しています。これはカリフォルニア州消費者プライバシー法（CCPA／CPRA）など一部の州の法律で、個人情報の「販売」または「共有」（クロスコンテキスト行動広告）にあたる場合があります。</p>
+    <ul>
+      <li>識別子（広告識別子、アナリティクスのアプリインスタンス ID）</li>
+      <li>インターネットその他のネットワーク上の活動（アプリの利用状況）</li>
+      <li>おおよその位置（IP アドレスから推定されるもの）</li>
+    </ul>
+    <p><strong>オプトアウト:</strong> アプリの「設定」→「アプリ情報」→「プライバシーの設定」から、個人情報の販売・共有をしないよう選べます。選んだ後はパーソナライズされない広告を表示し、アナリティクスのデータを広告のパーソナライズに使いません。権利を行使されたことを理由に、サービスで不利益な扱いをすることはありません。</p>
+    <p>タスクの内容・家族の名前・メールアドレスは、販売も広告のための共有もしません。</p>
+  </section>
+
+  <section>
+    <h2>7. アカウントとデータの削除</h2>
     <p>本アプリ内からアカウントとすべてのデータを削除できます。</p>
     <div class="delete-box">
       <strong>削除手順：</strong><br>
@@ -183,17 +210,17 @@
   </section>
 
   <section>
-    <h2>6. 子どものプライバシー</h2>
+    <h2>8. 子どものプライバシー</h2>
     <p>本アプリは家族向けに設計されており、13歳未満のお子様から意図的に個人情報を収集することはありません。子どもプロフィールは保護者が作成・管理するものであり、子ども本人がアカウントを作成したりログインしたりすることはありません。保護者の管理のもとでご利用ください。</p>
   </section>
 
   <section>
-    <h2>7. ポリシーの変更</h2>
+    <h2>9. ポリシーの変更</h2>
     <p>本ポリシーは予告なく変更される場合があります。変更後のポリシーはこのページに掲載し、最終更新日を更新します。</p>
   </section>
 
   <section>
-    <h2>8. お問い合わせ</h2>
+    <h2>10. お問い合わせ</h2>
     <p>プライバシーに関するご質問は下記までご連絡ください。</p>
     <p><a href="mailto:narukami.dev@gmail.com">narukami.dev@gmail.com</a></p>
   </section>
@@ -205,7 +232,7 @@
   <header>
     <div class="app-name">ReminDo</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: September 8, 2026</p>
+    <p class="updated">Last updated: December 3, 2026</p>
   </header>
 
   <section>
@@ -278,7 +305,7 @@
       <li><strong>Cloud Firestore</strong> — cross-device data sync</li>
       <li><strong>Firebase Analytics</strong> — anonymous usage statistics</li>
       <li><strong>Firebase Crashlytics</strong> — crash report collection</li>
-      <li><strong>Google AdMob</strong> — ad delivery (free plan only)</li>
+      <li><strong>Google AdMob</strong> — ad delivery</li>
       <li><strong>Google Calendar API</strong> — calendar sync (only when the user enables the integration)</li>
       <li><strong>Google Play Billing</strong> — subscription purchase and status verification</li>
       <li><strong>Amazon Alexa (Alexa Skills Kit)</strong> — voice assistant integration. When enabled, account linking associates your app user ID with your Amazon voice assistant user ID. This allows the app to notify you of pending task counts at reminder times and to read out the details of your pending tasks (title and the family member responsible) when you ask. No information is sent to Amazon unless you enable this integration.</li>
@@ -298,7 +325,34 @@
   </section>
 
   <section>
-    <h2>5. Account and Data Deletion</h2>
+    <h2>5. Users in the European Economic Area (EEA), the UK and Switzerland</h2>
+    <p>If you are in these regions, the app shows a consent message from Google's User Messaging Platform on first launch. The following processing is based on your consent (GDPR Art. 6(1)(a)):</p>
+    <ul>
+      <li>Storing and accessing information on your device (advertising ID, analytics app instance ID)</li>
+      <li>Personalized ads and ad measurement (Google AdMob)</li>
+      <li>Collecting usage statistics (Firebase Analytics)</li>
+    </ul>
+    <p>The app's Firebase Analytics is not linked to Google Ads. You can use the app without consenting; in that case the app shows non-personalized or limited ads (or no ads) and analytics runs only without cookies or identifiers.</p>
+    <p>Your account and task data (Firebase Authentication, Cloud Firestore) are processed to provide the service to you (GDPR Art. 6(1)(b)). Crash reports (Firebase Crashlytics) are collected on the basis of our legitimate interest in fixing bugs and keeping the app working safely (GDPR Art. 6(1)(f)).</p>
+    <p><strong>Changing or withdrawing consent:</strong> open the app's Settings &rarr; App info &rarr; Privacy settings at any time.</p>
+    <p><strong>Your rights:</strong> you have the right to access, rectify and erase your data, to restrict or object to processing, to data portability, to withdraw consent, and to lodge a complaint with your local supervisory authority. You can delete your account and data within the app (see section 7). For other requests, contact us at the address below. For data processed by Google, you can also use the methods described in Google's Privacy Policy.</p>
+    <p>Data may be processed on Google's servers, including servers outside the EEA.</p>
+  </section>
+
+  <section>
+    <h2>6. Users in U.S. States (California and others)</h2>
+    <p>We do not sell personal information for money. However, for ad delivery and ad measurement, we share the following information with Google, which may count as a "sale" or "sharing" (cross-context behavioral advertising) of personal information under some state laws such as the California Consumer Privacy Act (CCPA/CPRA):</p>
+    <ul>
+      <li>Identifiers (advertising ID, analytics app instance ID)</li>
+      <li>Internet or other network activity (app usage)</li>
+      <li>Approximate location (inferred from IP address)</li>
+    </ul>
+    <p><strong>Opting out:</strong> open the app's Settings &rarr; App info &rarr; Privacy settings to opt out of the sale or sharing of your personal information. After you opt out, the app shows non-personalized ads and does not use analytics data for ad personalization. We will not discriminate against you for exercising your rights.</p>
+    <p>We do not sell, or share for advertising, your task contents, family members' names or your email address.</p>
+  </section>
+
+  <section>
+    <h2>7. Account and Data Deletion</h2>
     <p>You can delete your account and all associated data from within the app.</p>
     <div class="delete-box">
       <strong>How to delete your account:</strong><br>
@@ -325,17 +379,17 @@
   </section>
 
   <section>
-    <h2>6. Children's Privacy</h2>
+    <h2>8. Children's Privacy</h2>
     <p>This app is designed for families and does not intentionally collect personal information from children under 13. Child profiles are created and managed by a parent; children do not create accounts or log in themselves. Please use the app under parental supervision.</p>
   </section>
 
   <section>
-    <h2>7. Changes to This Policy</h2>
+    <h2>9. Changes to This Policy</h2>
     <p>We may update this policy at any time. Changes will be posted on this page with an updated date.</p>
   </section>
 
   <section>
-    <h2>8. Contact</h2>
+    <h2>10. Contact</h2>
     <p><a href="mailto:narukami.dev@gmail.com">narukami.dev@gmail.com</a></p>
   </section>
 
